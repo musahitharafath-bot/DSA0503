@@ -1,0 +1,77 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOK4KwAwO8phHaBwmZHwEjp",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/musahitharafath-bot/DSA0503/blob/main/EXP_1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xDdzU8_mzuKq",
+        "outputId": "cdd06ce2-1471-4a21-ee45-e6ad4a2c1aa4"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "success\n",
+            "   Order_ID  Order_Date Customer_ID Customer_Name       City Product_Category  \\\n",
+            "0  ORD10001  2025-01-11    CUST1006  Customer_189  HYDERABAD             Home   \n",
+            "1  ORD10002  2025-04-08    CUST1109  Customer_170  Hyderabad            Books   \n",
+            "2  ORD10003  2025-03-12    CUST1121  Customer_209      Salem      Electronics   \n",
+            "3  ORD10004  2025-12-30    CUST1010   Customer_79     Trichy             Home   \n",
+            "4  ORD10005  2025-02-27    CUST1091  Customer_146     Trichy             Home   \n",
+            "\n",
+            "    Product_Name  Quantity  Unit_Price  Discount_Percent Payment_Mode  \\\n",
+            "0          Mixer         4       299.0                10  Credit Card   \n",
+            "1  Python Basics         5       299.0                 5  Credit Card   \n",
+            "2         Laptop         4     45999.0                15         Cash   \n",
+            "3   Cookware Set         4      2499.0                 0  Credit Card   \n",
+            "4           Lamp         3       199.0                 5   debit card   \n",
+            "\n",
+            "  Order_Status  Total_Amount  \n",
+            "0    Delivered       1076.40  \n",
+            "1      Shipped       1420.25  \n",
+            "2    Delivered     156396.60  \n",
+            "3      Pending       9996.00  \n",
+            "4    Delivered        567.15  \n"
+          ]
+        }
+      ],
+      "source": [
+        "import numpy as np\n",
+        "import pandas as pd\n",
+        "print(\"success\")\n",
+        "df=pd.read_csv(r\"/content/messy_ecommerce_sales_1000.csv\")\n",
+        "print(df.head())"
+      ]
+    }
+  ]
+}
